@@ -8,5 +8,4 @@ TestLed is one of [Richèl Bilderbeek's testing tools](https://richelbilderbeek.
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/TestLed)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)

@@ -73,7 +73,6 @@ void ribi::QtTestLedModifyDialog::Test() noexcept
   }
   const TestTimer test_timer(__func__,__FILE__,1.0);
   QtTestLedModifyDialog d;
-  #ifdef FIX_ISSUE_1
   //Dialog must change the LED
   {
     const Led led;
@@ -85,6 +84,5 @@ void ribi::QtTestLedModifyDialog::Test() noexcept
     d.GetQtDialog()->SetLed(led);
     assert(d.GetQtLed()->GetLed() == led);
   }
-  #endif // FIX_ISSUE_1
 }
 #endif
